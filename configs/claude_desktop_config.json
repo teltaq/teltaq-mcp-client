@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "support_bot": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote", "https://api.teltaq.com/mcp/mcp_XXXX",
+        "--transport", "http-only",
+        "--header", "Authorization:${TELTAQ_AUTH}"
+      ],
+      "env": { "TELTAQ_AUTH": "Bearer tq_mcp_XXXX" }
+    }
+  }
+}

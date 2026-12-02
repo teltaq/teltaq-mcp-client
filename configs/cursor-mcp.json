@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "support_bot": {
+      "url": "https://api.teltaq.com/mcp/mcp_XXXX",
+      "headers": { "Authorization": "Bearer tq_mcp_XXXX" }
+    }
+  }
+}

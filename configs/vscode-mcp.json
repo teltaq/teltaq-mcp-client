@@ -1,0 +1,17 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "teltaq-token",
+      "description": "Teltaq MCP endpoint token (tq_mcp_...)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "support_bot": {
+      "type": "http",
+      "url": "https://api.teltaq.com/mcp/mcp_XXXX",
+      "headers": { "Authorization": "Bearer ${input:teltaq-token}" }
+    }
+  }
+}
